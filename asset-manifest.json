@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-dashboard/static/css/main.08ca7eda.css",
+    "main.js": "/react-dashboard/static/js/main.37cf2c6d.js",
+    "index.html": "/react-dashboard/index.html",
+    "main.08ca7eda.css.map": "/react-dashboard/static/css/main.08ca7eda.css.map",
+    "main.37cf2c6d.js.map": "/react-dashboard/static/js/main.37cf2c6d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.08ca7eda.css",
+    "static/js/main.37cf2c6d.js"
+  ]
+}
